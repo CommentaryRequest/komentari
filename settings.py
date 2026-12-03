@@ -1,6 +1,6 @@
 from authsettings import *
 
-PROGRAM_VERSION = "2.5.3.1"
+PROGRAM_VERSION = "2.5.4"
 USERAGENT = f"Komentari/{PROGRAM_VERSION} by user #1054326"
 
 DEBUGMODE = False
@@ -82,7 +82,8 @@ CHINESE_SOURCES = [
     "mihuashi.com",
     "b23.tv",
     "xhslink.cn",
-    "xhslink.com"
+    "xhslink.com",
+    "rednote.com"
 ]
 
 # "Censored tags", posts with these tags are always skipped
